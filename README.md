@@ -51,6 +51,7 @@ Settings but without having to hack some obscure config file. Folks, we're livin
 - **Syntax highlighting**: Support for multiple programming languages, looks pretty ✨
 - **Vertical Ruler**: Keep those long lines under control
 - **Sort & reverse lines**: Order those lines too
+- **Filter selection through external commands**:
 - **URL encode/decode, upper/lower case, format JSON**: Sometimes you just have to
 
 
